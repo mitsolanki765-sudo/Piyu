@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Dear Piyuu 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>{
+  background: linear-gradient(to right,#ff4b7d,#ff9a9e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body{
+  margin:0;
+  font-family:'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  text-align:center;
+  overflow-x:hidden;
+}
+
+h1{
+  color:#fff;
+  font-size:2.7em;
+  margin-top:40px;
+}
+.subtitle{
+  color:#fff;
+  font-size:1.1em;
+  margin-bottom:20px;
+}
+
+.card{
+  background:white;
+  margin:25px auto;
+  padding:28px;
+  width:90%;
+  max-width:520px;
+  border-radius:28px;
+  box-shadow:0 18px 35px rgba(0,0,0,0.25);
+}
+
+.card p{
+  font-size:1.08em;
+  line-height:1.8;
+  color:#444;
+}
+
+/* Music button */
+#playBtn{
+  background:#fff;
+  color:#ff2f68;
+  border:none;
+  padding:14px 26px;
+  font-size:16px;
+  border-radius:30px;
+  cursor:pointer;
+  box-shadow:0 10px 20px rgba(0,0,0,0.25);
+  margin:20px 0;
+}
+
+#playBtn:hover{
+  transform:scale(1.05);
+}
+
+/* Floating hearts */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  font-size:24px;
+  animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp{
+  from{transform:translateY(0); opacity:1;}
+  to{transform:translateY(-120vh); opacity:0;}
+}
+
+footer{
+  color:white;
+  padding:25px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday 🎂💖</h1>
+<h2><i><b>Dear Piyuu 💐🌟</i></b></h2>
+<p>feels for good your dayy by mine..</p>
+
+<!-- 🎵 Play Music Button -->
+<button id="playBtn">▶ Play Love Story 🎶</button>
+
+<!-- 🎶 Background Music -->
+<audio id="bgMusic" loop>
+  <!-- Romantic instrumental (safe) -->
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+  <p>
+    Dear Piyuu... 🤍<br><br>
+    You are not just my best friend,💓<br>
+    you are my comfort, my smile,😆<br>
+    and the most beautiful part of my life🤭 <br>
+    you're first become in my life bestie..<br>
+  </p>
+</div>
+
+<div class="card">
+  <p>
+    Me and you creat your funnyy names<br>
+    Priyanka..💓 <br>
+    Dr..piyuuu..👩‍<br>
+    pinku..pinki..🎀<br>
+     last one your anger name as:<b>Guguiji😆🤭</b> <br>
+    
+  </p>
+</div>
+<div class="card">
+  <p>
+    From late-night talks 🌙 to endless laughter 😄<br>
+    every memory with you feels magical ✨
+  </p>
+</div>
+
+<div class="card">
+  <p>
+    On your special day 🎉<br>
+    I wish you endless happiness 🌸<br>
+    love 💞 and dreams come true 💫
+  </p>
+</div>
+<div class="card" style="font-size:60px; margin:20px 0;">
+🍝
+<p style="font-size:15px;margin:10px 0;"> kevi..lgii..meggiii..😋</p>
+<p style="font-size:15px;margin:10px 0;">meggii..girl..🥳</p>
+</div>
+
+
+
+<footer>
+  Made By Mitt ❤️<br>
+  For Dear Piyuu 🎀🤍
+</footer>
+
+<!-- 💖 Floating Hearts -->
+<script>
+for(let i=0;i<30;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="🌸";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(Math.random()*3+4)+"s";
+  document.body.appendChild(h);
+}
+
+/* Play music on button click */
+document.getElementById("playBtn").addEventListener("click", function(){
+  document.getElementById("bgMusic").play();
+  this.style.display="none";
+});
+</script>
+
+</body>
+</html>
